@@ -1,4 +1,4 @@
-ASF_IPC also provide a low-level way to call API, this way is also helpful if there is no high-level method to an endpoint.
+ASF_IPC also provide a low-level way to call API, this way is also helpful if there is no high-level method to an endpoint. Although I call them "low-level" method, they are still easier to use than building requests to ASF manully.
 
 First of all, also initialize an api object:
 
