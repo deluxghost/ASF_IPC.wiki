@@ -39,6 +39,12 @@ payload = json.dumps(bot_config)
 ret = api.post('Bot', botname, headers, payload)
 ```
 
+Another example:
+
+```python
+msg = api.post('Command', cmd, headers)
+```
+
 ## POST method (JSON data)
 
 This method is `post_json(endpoint, keyword=None, headers=None, body=None)`, same as pass `is_json=True` argument to above `post` method. This method will convert `body` to json string before sending request.
