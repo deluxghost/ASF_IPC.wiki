@@ -20,7 +20,7 @@ status = api.get_asf()
 
 ## Create/update GlobalConfig of ASF
 
-The method is `post_asf(global_config={})`.
+The method is `post_asf(global_config={})`, `global_config` should be a `dict` stands for the global config you want to post.
 
 Example:
 
@@ -52,7 +52,7 @@ api.delete_bot(['name', 'of', 'bots'])
 
 ## Create/update config of a bot
 
-The method is `post_bot(botname)`, the type of `botname` is `str`, stands for the name of bot, `config` should be a `dict` stands for the config properties you want to post. The return value is `None`.
+The method is `post_bot(botname)`, the type of `botname` is `str`, stands for the name of bot, `bot_config` should be a `dict` stands for the config properties you want to post. The return value is `None`.
 
 Example:
 
