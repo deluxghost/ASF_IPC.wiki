@@ -20,7 +20,7 @@ status = api.get_asf()
 
 ## Create/update GlobalConfig of ASF
 
-The method is `post_asf(global_config={})`, `global_config` should be a `dict` stands for the global config you want to post.
+The method is `post_asf(global_config)`, `global_config` should be a `dict` stands for the global config you want to post.
 
 Example:
 
