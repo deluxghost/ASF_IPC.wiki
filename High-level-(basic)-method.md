@@ -10,12 +10,22 @@ api = asf.IPC(ipc='http://127.0.0.1:1242/', password='YOUR IPC PASSWORD')
 
 ## Fetch general data about ASF
 
-The method is `get_ASF()`, returns a `dict` as the data of ASF.
+The method is `get_asf()`, returns a `dict` as the data of ASF.
 
 Example:
 
 ```python
 status = api.get_asf()
+```
+
+## Create/update GlobalConfig of ASF
+
+The method is `post_asf(global_config={})`.
+
+Example:
+
+```python
+api.post_asf(global_config={'AutoRestart':False})
 ```
 
 ## Fetch status of bots
@@ -47,7 +57,7 @@ The method is `post_bot(botname)`, the type of `botname` is `str`, stands for th
 Example:
 
 ```python
-api.post_bot('name of bot', config={'BotName': 'foobar'}, KeepSensitiveDetails=True)
+api.post_bot('name of bot', bot_config={'BotName': 'foobar'}, KeepSensitiveDetails=True)
 ```
 
 ## Execute command
