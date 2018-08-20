@@ -74,8 +74,10 @@ message = api.command('version')
 
 There are some others high-level method:
 
-* `get_structure(str:structure_name)`
-* `get_type(str:type_name)`
-* `post_games_to_redeem_in_background(str:botname, dict:games)`
+* `get_structure(structure_name: str)`
+* `get_type(type_name: str)`
+* `get_games_to_redeem_in_background(botnames: str or list)`
+* `delete_games_to_redeem_in_background(botnames: str or list)`
+* `post_games_to_redeem_in_background(botname: str, games: dict)`
 
 You may want to check [ASF Wiki](https://github.com/JustArchi/ArchiSteamFarm/wiki/IPC) for more details.
